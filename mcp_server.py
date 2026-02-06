@@ -66,3 +66,7 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
+def cli():
+    """CLI entry point for setuptools"""
+    asyncio.run(main())
